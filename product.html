@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AppStore | Products</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>AppStore - Products</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <header>
-        <div class="logo">AppStore</div>
-
+        <h1>AppStore</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="product.html">Products</a>
@@ -19,31 +17,41 @@
         </nav>
     </header>
 
-    <main class="products">
-        <h1>Our Applications</h1>
+    <main>
+        <section class="hero">
+            <h2>Our Applications</h2>
+            <p>Explore our collection of useful applications.</p>
+        </section>
 
-        <div class="product-container">
+        <section class="featured-apps">
+            <h2>Available Apps</h2>
 
-            <div class="product-card">
-                <h2>WhatsApp</h2>
-                <p>Stay connected with friends and family.</p>
+            <div class="app-container">
+
+                <div class="app-card">
+                    <h3>Task Manager</h3>
+                    <p>Organize your daily tasks easily.</p>
+                    <button class="btn">View Details</button>
+                </div>
+
+                <div class="app-card">
+                    <h3>Music Player</h3>
+                    <p>Listen to your favorite music.</p>
+                    <button class="btn">View Details</button>
+                </div>
+
+                <div class="app-card">
+                    <h3>Learning App</h3>
+                    <p>Improve your skills and knowledge.</p>
+                    <button class="btn">View Details</button>
+                </div>
+
             </div>
-
-            <div class="product-card">
-                <h2>Spotify</h2>
-                <p>Listen to your favorite music anytime.</p>
-            </div>
-
-            <div class="product-card">
-                <h2>YouTube</h2>
-                <p>Watch videos and discover new content.</p>
-            </div>
-
-        </div>
+        </section>
     </main>
 
     <footer>
-        <p>© 2027 AppStore. All Rights Reserved.</p>
+        <p>&copy; 2027 AppStore. All rights reserved.</p>
     </footer>
 
 </body>

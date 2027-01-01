@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AppStore | Contact</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>AppStore - Contact</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <header>
-        <div class="logo">AppStore</div>
-
+        <h1>AppStore</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="product.html">Products</a>
@@ -19,25 +17,31 @@
         </nav>
     </header>
 
-    <main class="contact">
-        <h1>Contact Us</h1>
+    <main>
+        <section class="hero">
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you.</p>
+        </section>
 
-        <p>Email: support@appstore.com</p>
-        <p>Phone: +966 500000000</p>
+        <section class="featured-apps">
+            <h2>Send Us a Message</h2>
 
-        <form id="contactForm">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <textarea placeholder="Your Message" required></textarea>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
 
-            <button type="submit" class="btn">Send Message</button>
-        </form>
+            <p id="formResponse"></p>
+        </section>
     </main>
 
     <footer>
-        <p>© 2027 AppStore. All Rights Reserved.</p>
+        <p>&copy; 2027 AppStore. All rights reserved.</p>
     </footer>
 
-    <script src="./js/script.js"></script>
+    <script src="js/script.js"></script>
+
 </body>
 </html>
